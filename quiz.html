@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Career Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="quiz-header">
+    <h1>🎯 Career Interest Quiz</h1>
+    <p>Answer the questions to discover your career fit!</p>
+  </header>
+
+  <main class="quiz-container">
+    <!-- ✅ FORM STARTS HERE -->
+    <form id="quizForm">
+      <div class="question">
+        <p>1. What kind of problems do you enjoy solving?</p>
+        <label><input type="radio" name="q1" value="Tech" required> Logical or technical problems</label><br>
+        <label><input type="radio" name="q1" value="Arts"> Visual or emotional expression</label><br>
+        <label><input type="radio" name="q1" value="Commerce"> Financial or business-related problems</label>
+      </div>
+
+      <div class="question">
+        <p>2. Which activity sounds more interesting to you?</p>
+        <label><input type="radio" name="q2" value="Arts" required> Designing posters or painting</label><br>
+        <label><input type="radio" name="q2" value="Tech"> Writing code or debugging</label><br>
+        <label><input type="radio" name="q2" value="Commerce"> Analyzing business trends</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which skill do you want to improve the most?</p>
+        <label><input type="radio" name="q3" value="Tech" required> Coding / Tech Tools</label><br>
+        <label><input type="radio" name="q3" value="Arts"> Drawing / Creativity</label><br>
+        <label><input type="radio" name="q3" value="Commerce"> Communication / Sales</label>
+      </div>
+
+      <div class="question">
+        <p>4. Which environment do you enjoy more?</p>
+        <label><input type="radio" name="q4" value="Commerce" required> Corporate & marketing</label><br>
+        <label><input type="radio" name="q4" value="Tech"> Innovative tech startups</label><br>
+        <label><input type="radio" name="q4" value="Arts"> Creative studios or art spaces</label>
+     </div>
+
+      <div class="question">
+        <p>5. What motivates you the most?</p>
+        <label><input type="radio" name="q5" value="Arts" required> Expressing myself</label><br>
+        <label><input type="radio" name="q5" value="Tech"> Solving complex problems</label><br>
+        <label><input type="radio" name="q5" value="Commerce"> Earning and investing smartly</label>
+      </div>
+
+
+      <div class="quiz-footer">
+        <button type="submit">See My Result</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/quiz.js"></script>
+  
+  
+</body>
+</html>

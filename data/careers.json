@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Which subject do you enjoy the most?",
+    "options": ["Math", "Biology", "Art", "Business", "Psychology"]
+  },
+  {
+    "question": "What kind of work appeals to you?",
+    "options": ["Logical problem-solving", "Helping people", "Creative design", "Managing things", "Research & analysis"]
+  },
+  {
+    "question": "Pick a tool you'd love to work with:",
+    "options": ["Code editors", "Medical tools", "Canvas/Paint", "Excel", "Human mind"]
+  }
+]

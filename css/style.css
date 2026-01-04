@@ -1,0 +1,140 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.career-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid #4b7bec;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-left-color: #00a8ff;
+}
+
+.career-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #2f3640;
+}
+
+.career-card ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.career-card li {
+    margin-bottom: 6px;
+    color: #34495e;
+}
+.quiz-link {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.quiz-button {
+  display: inline-block;
+  background-color: #28a745;
+  color: white;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.quiz-button:hover {
+  background-color: #218838;
+   transform: scale(1.05);
+  border:solid black 5px;
+}
+
+/* ---- Quiz Design Enhancements ---- */
+.quiz-header {
+  text-align: center;
+  padding: 30px;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #ccc;
+}
+
+.quiz-header h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.quiz-header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.quiz-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+.question {
+  margin-bottom: 25px;
+}
+
+.question p {
+  font-weight: bold;
+  color: #333;
+}
+
+.question label {
+  display: block;
+  font-size: 1rem;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.quiz-footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.quiz-footer button {
+  padding: 12px 28px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.quiz-footer button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+  border: solid rgb(2, 2, 71) 4px;
+  
+}
